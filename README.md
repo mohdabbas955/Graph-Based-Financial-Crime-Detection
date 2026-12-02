@@ -61,10 +61,6 @@ A Graph Neural Network uses message passing to combine information from a node a
 5. Explain selected model predictions using GNNExplainer.
 6. Serve prediction and explanation results through an API and dashboard.
 
-## 🔄 End-to-end workflow
-
-<img src="assets/transaction-graph-workflow.svg" alt="End-to-end graph-based financial crime detection workflow" width="100%">
-
 ### Step-by-step explanation
 
 | Stage | What happens | Output |
@@ -365,19 +361,7 @@ The checked items describe functionality documented in the upstream repository. 
 - A benchmark result does not guarantee performance on live financial data.
 - Use authorised data only and follow applicable privacy, security, and regulatory requirements.
 
-## 📚 Acknowledgements
 
-This project is adapted from the open-source work:
-
-[markasame/fraud-detection-gnn](https://github.com/markasame/fraud-detection-gnn)
-
-The upstream project provides the Elliptic graph workflow, GraphSAGE model, XGBoost comparison, GNNExplainer workflow, FastAPI service, and Streamlit dashboard.
-
-If you fork or adapt the repository, retain the original author's attribution and applicable licence notices. Clearly document your own experiments and modifications. Do not present inherited code as entirely original work.
-
-## 📄 License
-
-The upstream repository indicates an MIT licence. Preserve its copyright and licence notices when redistributing modified code, and review the licence file in the exact version you fork.
 
 ---
 
