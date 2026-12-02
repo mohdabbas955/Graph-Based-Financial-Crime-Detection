@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<rect width="1000" height="430" rx="22" fill="#fbfdff"/>
+<text x="500" y="42" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#172554">Illustrative Transaction Network</text>
+<text x="500" y="70" text-anchor="middle" font-family="Arial" font-size="15" fill="#64748b">Conceptual example — not an actual model output</text>
+<g stroke="#94a3b8" stroke-width="3" fill="none">
+<path d="M120 190L270 115L425 190L570 105L730 185L870 115"/>
+<path d="M120 190L250 320L425 190L540 320L730 185L850 320"/>
+<path d="M270 115L540 320M570 105L850 320M250 320L730 185"/>
+</g>
+<ellipse cx="570" cy="220" rx="245" ry="145" fill="#fee2e2" opacity=".35" stroke="#ef4444" stroke-width="2" stroke-dasharray="8 7"/>
+<g>
+<circle cx="120" cy="190" r="25" fill="#10b981"/><circle cx="270" cy="115" r="25" fill="#10b981"/>
+<circle cx="425" cy="190" r="28" fill="#ef4444"/><circle cx="570" cy="105" r="25" fill="#6366f1"/>
+<circle cx="730" cy="185" r="28" fill="#ef4444"/><circle cx="870" cy="115" r="25" fill="#10b981"/>
+<circle cx="250" cy="320" r="25" fill="#6366f1"/><circle cx="540" cy="320" r="28" fill="#ef4444"/>
+<circle cx="850" cy="320" r="25" fill="#10b981"/>
+</g>
+<g font-family="Arial" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">
+<text x="120" y="195">T1</text><text x="270" y="120">T2</text><text x="425" y="195">T3</text><text x="570" y="110">T4</text><text x="730" y="190">T5</text><text x="870" y="120">T6</text><text x="250" y="325">T7</text><text x="540" y="325">T8</text><text x="850" y="325">T9</text>
+</g>
+<g font-family="Arial" font-size="14" fill="#334155">
+<circle cx="350" cy="390" r="8" fill="#10b981"/><text x="366" y="395">Legitimate-labelled</text>
+<circle cx="535" cy="390" r="8" fill="#ef4444"/><text x="551" y="395">Illicit-labelled</text>
+<circle cx="700" cy="390" r="8" fill="#6366f1"/><text x="716" y="395">Unlabelled / other</text>
+</g>
+</svg>

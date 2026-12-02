@@ -1,0 +1,20 @@
+{
+  "precision": 0.75,
+  "recall": 0.7368,
+  "f1": 0.7434,
+  "auc_pr": 0.7909,
+  "roc_auc": 0.9215,
+  "confusion_matrix": [
+    [
+      15321,
+      266
+    ],
+    [
+      285,
+      798
+    ]
+  ],
+  "threshold": 0.5,
+  "n_test": 16670,
+  "n_fraud": 1083
+}

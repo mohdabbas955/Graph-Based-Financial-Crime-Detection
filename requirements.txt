@@ -1,0 +1,15 @@
+# CPU-only PyTorch wheels (no CUDA download, works on free compute)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.12.1
+torch-geometric==2.8.0
+xgboost==3.3.0
+scikit-learn==1.9.0
+pandas==3.0.3
+numpy==2.5.1
+matplotlib==3.11.0
+networkx==3.6.1
+fastapi==0.139.0
+uvicorn[standard]==0.50.2
+streamlit==1.58.0
+pyvis==0.3.2
+requests==2.34.2
